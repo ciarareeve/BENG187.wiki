@@ -1,4 +1,4 @@
-# Meeting Logs
+# Meeting Logs (IN PROGRESS ‐‐ NOT YET UP TO DATE)
 
 For meeting notes and logs, you can choose from the following options:
 
