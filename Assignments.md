@@ -1,9 +1,3 @@
-# Upcoming Assignments
-
-This page lists all upcoming assignments with their due dates, current status, and any relevant updates or comments. Each entry includes a link to the assignment document.
-
-# Assignment Tracker
-
 # Assignment Tracker
 
 | **Assignment**                          | **Due Date**        | **Date Submitted** | **Status**            | **Comments/Updates**                               | **Document Link**            |
