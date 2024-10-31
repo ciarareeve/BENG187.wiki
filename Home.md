@@ -16,7 +16,7 @@ Welcome to the WebSTR Project Wiki. This space will serve as a comprehensive rep
 - **Mentor**: Dr. Melissa Gymrek  
   - **Email**: [melissa.gymrek@ucsd.edu](mailto:melissa.gymrek@ucsd.edu)
 - **Team Members**:
-  - **Ciara Reeve** - [ciara.reeve@ucsd.edu](mailto:ciara.reeve@ucsd.edu) | Phone: (Your Number)
+  - **Ciara Reeve** - [cireeve@ucsd.edu](mailto:cireeve@ucsd.edu) | Phone: (760)-445-8584
   - **Nicholas Hubbard** - [nhubbbard@ucsd.edu](mailto:nhubbard@ucsd.edu) | Phone: (310)-488-9404
 
 ## Regular Meeting Times
